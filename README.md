@@ -1,7 +1,7 @@
 # اي هيرب — تحميل نسخة أندرويد
 
-**آخر نسخة (رابط ثابت):**
-https://github.com/mortada6150/iherb-app-releases/releases/latest/download/ihrb.apk
+**آخر نسخة (رابط ثابت):** الإصدار الحالي في ملف `version.txt`
+https://github.com/mortada6150/iherb-app-releases/raw/main/ihrb.apk
 
 افتح الرابط من الموبايل، نزّل الملف وسطّبه. لو الموبايل طلب إذن «التثبيت من مصادر غير معروفة» وافق عليه.
 النسخة الجديدة بتتسطّب فوق القديمة، والبيانات بتفضل زي ما هي.
